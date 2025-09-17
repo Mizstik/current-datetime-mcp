@@ -1,0 +1,16 @@
+{
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.18.0"
+  },
+  "name": "current-date-time-mcp",
+  "version": "1.0.0",
+  "description": "MCP server for getting current date and time",
+  "type": "module",
+  "main": "main.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "Mizstik",
+  "license": "MIT"
+}
